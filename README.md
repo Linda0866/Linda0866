@@ -11,4 +11,4 @@ I build robotics control systems and lightweight embedded projects that make eve
 **Hardware & tools:** STM32, UART/SPI/I2C, PID control, Git, Linux
 
 ## Get in touch
-[LinkedIn](your-link) · [email@example.com](mailto:email@example.com)
+[LinkedIn](https://www.linkedin.com/in/linda-lin-5357a6314/) · lindalin0866@gmail.com
