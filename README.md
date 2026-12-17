@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Linda 👋
 
-<!--
-**Linda0866/Linda0866** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build robotics control systems and lightweight embedded projects that make everyday life easier.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Member of **HKUST Robotics**, working on remote control and embedded systems with STM32 and CAN
+- Learning: Computer Vision, ROS2
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+**Languages:** Python, C, JavaScript, SQL
+**Hardware & tools:** STM32, UART/SPI/I2C, PID control, Git, Linux
+
+## Get in touch
+[LinkedIn](your-link) · [email@example.com](mailto:email@example.com)
